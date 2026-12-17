@@ -49,8 +49,8 @@ Inneholder ikke gruppeskrevne oppgaver
 - Etisk hacking : A
     - [Hometask](./etisk-hacking/hometask.pdf) (30%)
     - [Eksamen](./etisk-hacking/final.pdf) (70%)
-- [Maskinnær programmering](./maskinner/besvarelse.pdf) : A
-- [Programmeringsspråk](./programmeringsprak/besvarelse.pdf) : A
+- [Maskinnær programmering](./maskinner/) : A
+- [Programmeringsspråk](./programmeringsprak/) : A
 - Lineær algebra : TBD
 
 ## Emnekoder
