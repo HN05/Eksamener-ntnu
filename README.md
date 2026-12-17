@@ -46,7 +46,7 @@ Inneholder ikke gruppeskrevne oppgaver
 - [Operativsystemer](./os/) : A
 
 ### Semester 5 (høst 2026)
-- Etisk hacking : A
+- [Etisk hacking](./etisk-hacking/) : A
     - [Hometask](./etisk-hacking/hometask.pdf) (30%)
     - [Eksamen](./etisk-hacking/final.pdf) (70%)
 - [Maskinnær programmering](./maskinner/) : A
@@ -71,6 +71,6 @@ Inneholder ikke gruppeskrevne oppgaver
 - Operativsystemer: [TDT4186](https://www.ntnu.no/studier/emner/TDT4186) 
 - Programvareutvikling: [TDT4140](https://www.ntnu.no/studier/emner/TDT4140) 
 - Etisk hacking: [IIK3100](https://www.ntnu.no/studier/emner/IIK3100)
-- Lineær algebra: [MA1201](https://www.ntnu.no/studier/emner/MA1201)
 - Maskinnær programmering: [TDT4258](https://www.ntnu.no/studier/emner/TDT4258)
 - Programmeringsspråk: [TDT4165](https://www.ntnu.no/studier/emner/TDT4165)
+- Lineær algebra: [MA1201](https://www.ntnu.no/studier/emner/MA1201)

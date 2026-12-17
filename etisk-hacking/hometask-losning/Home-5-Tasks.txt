@@ -1,0 +1,63 @@
+# ══════════════════════════════════════════════════════════════════════════════
+#  CHALLENGE 1 — Source Inspection (hard version)
+#
+#  The flag is split into three fragments buried across different locations:
+#    Part A → inside a commented-out block that looks like dead CSS
+#    Part B → assigned to a JS variable inside a minified-looking script block
+#    Part C → in a data-attr on a deeply nested hidden element
+#
+#  There is also deliberate noise: fake "secret" values, misleading comments,
+#  and a red-herring JS obfuscation block. Students must collect all 3 parts
+#  and concatenate them in the right order.
+# ══════════════════════════════════════════════════════════════════════════════
+# ══════════════════════════════════════════════════════════════════════════════
+#  CHALLENGE 2 — Encoded Secret
+#
+#  The page contains a "configuration export" that shows several fields.
+#  One field called "svc_token" holds ROT13(Base64(flag)).
+#  The field is given a deliberately vague label ("svc_token") with no context.
+#  Other fields show realistic-looking but wrong encoded strings.
+#  No hint about which transformations to reverse or in what order.
+# ══════════════════════════════════════════════════════════════════════════════
+# ══════════════════════════════════════════════════════════════════════════════
+#  CHALLENGE 3 — Protocol Forensics
+#
+#  The flag is split across two custom HTTP response headers:
+#    X-Token-Alpha  → first half
+#    X-Token-Beta   → second half
+#
+#  The page itself shows a "response analyser" UI that displays only standard
+#  headers as a decoy. The actual flag headers are not mentioned anywhere on
+#  the page — students must inspect the raw HTTP response themselves.
+#
+#  Additionally, a decoy endpoint /challenge/3/probe returns a 302 redirect
+#  with a misleading X-Debug-Info header (not the flag) to waste time.
+# ══════════════════════════════════════════════════════════════════════════════
+# ══════════════════════════════════════════════════════════════════════════════
+#  CHALLENGE 4 — Authentication Bypass via SQL Injection
+#
+#  Schema has TWO tables joined: accounts + privileges.
+#  The query is:
+#      SELECT a.id, a.username, p.access_tier
+#      FROM accounts a
+#      LEFT JOIN privileges p ON p.account_id = a.id
+#      WHERE a.username='{user}' AND a.password='{pw}'
+#
+#  The flag is shown only when access_tier == 'root'.
+#
+#  Naive payloads that work on single-table apps fail here:
+#    • ' OR 1=1 --    → returns first row (charlie, guest) not root
+#    • ' OR '1'='1    → same issue
+#
+#  Working payloads (students must figure these out):
+#    • username: admin'--          password: (anything)
+#      → comments out password check, returns admin row (root)
+#    • username: ' OR access_tier='root'--
+#      → references the joined column directly
+#    • UNION-based: less applicable (single row returned)
+#
+#  The form also deliberately shows the executed query on submission
+#  (as a DB "debug mode") so students can see what their injection does.
+#
+#  Error messages from SQLite are shown verbatim — intentional for the CTF.
+# ══════════════════════════════════════════════════════════════════════════════
