@@ -46,12 +46,12 @@ Inneholder ikke gruppeskrevne oppgaver
 - [Operativsystemer](./os/) : A
 
 ### Semester 5 (høst 2026)
-- Etisk hacking : TBD
-    - [Hometask](./etisk-hacking/hometask.pdf) (30%) : TBD
-    - Eksamen (70%) : TBD
+- Etisk hacking : A
+    - [Hometask](./etisk-hacking/hometask.pdf) (30%)
+    - [Eksamen](./etisk-hacking/final.pdf) (70%)
+- [Maskinnær programmering](./maskinner/besvarelse.pdf) : A
+- [Programmeringsspråk](./programmeringsprak/besvarelse.pdf) : A
 - Lineær algebra : TBD
-- Maskinnær programmering : TBD
-- Programmeringsspråk : TBD
 
 ## Emnekoder
 - Exphil: [EXPH0300](https://www.ntnu.no/studier/emner/EXPH0300/)
